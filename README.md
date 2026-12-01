@@ -1,8 +1,11 @@
-<h3 align="center">Hey 👋What's Up?</h3>
+<h1 align="center">Harsh Pathak</h1>
+<p align="center">
+  <strong>Full Stack Developer & AI/ML Engineer</strong> · B.Tech CSE @ Parul University · <a href="https://www.harshcodes.in">Portfolio</a> · <a href="https://www.harshcodes.in/resume">Resume</a> · <a href="https://www.harshcodes.in/Harsh_Resume.pdf">Resume PDF</a>
+</p>
 
 ###
 
-<h3 align="left">I'm Harsh...!  <br><br>Full Stack Developer focused on building scalable, real-world applications.<br><br>I work with modern web technologies to turn ideas into production-ready products — not just tutorials.<br><br>- 🚀 Currently building: Real-world projects & tools<br>- 💻 Tech: JavaScript, React, Node.js, MongoDB<br>- ⚡ Focus: Performance, clean architecture, and practical solutions<br><br>I believe in learning by building and shipping, not just consuming content.</h3>
+<h3 align="left">I'm Harsh Pathak (<a href="https://www.harshcodes.in">harshcodes.in</a>)!<br><br>Full Stack Developer & AI/ML Engineer focused on building scalable, production-grade applications and ML systems.<br><br>- 🔋 Currently building: <a href="https://github.com/atul-upadhyay-7/SGE">SGE</a> (Battery Predictive Maintenance ML + IoT) & co-building <a href="https://nyric-ai.online">NYRIC-AI</a><br>- 🚀 Featured Work: <a href="https://www.droits.in">DROITS / HAQ</a> · <a href="https://stock-iq-eight.vercel.app/">StockIQ</a> · <a href="https://github.com/Harsh-Codes-77/context-bridge">Context Bridge</a><br>- 🌐 Open Source & Orgs: CNCF Volcano, GitVerse, GSSoC (<code>devtrack</code>), Graphify Labs<br>- 📄 Resume: <a href="https://www.harshcodes.in/resume">harshcodes.in/resume</a> (<a href="https://www.harshcodes.in/Harsh_Resume.pdf">PDF</a>)</h3>
 
 ###
 
@@ -71,13 +74,19 @@
 ###
 
 <div align="center">
+  <a href="https://www.harshcodes.in" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=vercel&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Harsh Pathak Portfolio" />
+  </a>
+  <a href="https://www.harshcodes.in/resume" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Resume&logo=readthedocs&label=&color=34D399&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Harsh Pathak Resume" />
+  </a>
   <a href="https://www.linkedin.com/in/init-harsh-codes/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Harsh Pathak LinkedIn"  />
   </a>
   <a href="https://x.com/harsh_7752" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
+    <img src="https://img.shields.io/static/v1?message=X&logo=x&label=&color=111111&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Harsh Pathak X"  />
   </a>
-  <a href="pharshpathak703@gmail.com" target="_blank">
+  <a href="mailto:pharshpathak703@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
   </a>
 </div>
